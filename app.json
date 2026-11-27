@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "ECC Student Success Hub",
+    "slug": "ecc-student-success-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.joshuamcanuff.eccstudentsuccesshub",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#14532D"
+      },
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#14532D",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#101915"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cb0fcdd3-6505-4f15-be00-5e438dfdef85"
+      }
+    },
+    "owner": "steppa4x"
+  }
+}
